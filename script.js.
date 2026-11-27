@@ -1,0 +1,11 @@
+
+const button = document.getElementById("simulate");
+const result = document.getElementById("result");
+
+button.addEventListener("click", function () {
+  result.textContent =
+    "DEMO: A suspicious linking attempt was simulated. No account was connected and no information was collected.";
+
+  button.textContent = "Simulation Complete";
+  button.disabled = true;
+});
