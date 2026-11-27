@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhatsApp Security Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">☎</div>
+  <div>
+    <h2>WhatsApp</h2>
+    <small>SECURITY AWARENESS DEMO</small>
+  </div>
+  <span class="demo">DEMO</span>
+</header>
+
+<main>
+  <section class="card">
+    <div class="icon">🛡️</div>
+    <h1>Link a Device</h1>
+    <p class="subtitle">
+      Educational simulation of a device-linking prompt.
+    </p>
+
+    <div class="device">
+      <div class="computer">💻</div>
+      <h3>Computer Browser</h3>
+      <p>Simulated device</p>
+    </div>
+
+    <div class="qr">
+      <div class="qr-pattern">▦</div>
+      <strong>DEMO QR</strong>
+      <small>Not a real WhatsApp code</small>
+    </div>
+
+    <button id="simulate">Simulate Link Attempt</button>
+
+    <p id="result" aria-live="polite"></p>
+
+    <div class="warning">
+      <strong>Security warning</strong>
+      <p>
+        Never scan QR codes from unknown websites.
+        Always verify device-linking requests inside
+        the official WhatsApp application.
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  Cybersecurity Education Project · Not affiliated with WhatsApp
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
